@@ -1,0 +1,1319 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <title>Navbar Example</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Lateef:wght@200;300;400;500;600;700;800&family=Noto+Kufi+Arabic:wght@100..900&family=Pompiere&family=Smooch+Sans:wght@100..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body dir="rtl">
+
+  <nav class="fixed-top navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+
+      <!-- الصورة على اليمين -->
+      <a class="navbar-brand" href="#">
+        <img style="width: 40px;" src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="">
+      </a>
+
+      <!-- زرار التوجلر للموبايل -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- القوائم + زر التسوق -->
+      <div class="collapse navbar-collapse flex-column flex-lg-row" id="navbarSupportedContent">
+
+        <!-- القوائم -->
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">الرئيسية</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-light" href="#">من نحن</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-light" href="#">تسجيل دخول</a>
+            
+          <li class="nav-item dropdown">
+            <a style="margin-top: 2px;" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">الأصناف</a>
+            <ul class="dropdown-menu text-center"  style="background-color: rgba(0, 98, 255, 0.67);">
+              <li><a style="border-bottom: 1px solid rgba(186, 185, 185, 0.728);padding-bottom: 10px;" class="dropdown-item page" href="man.html">لبس رجالي</a></li>
+              <li><a style="border-bottom: 1px solid rgba(186, 185, 185, 0.728);padding-bottom: 10px;" class="dropdown-item page" href="woman.html">لبس نسائي</a></li>
+              <li><a class="dropdown-item page" href="cids.html">لبس اطفالي</a></li>
+            </ul>
+          </li>
+      </div>
+      <!-- زرار التسوق -->
+      <a class="btn btn-primary" data-bs-toggle="offcanvas" href="#offcanvasExample" role="button"
+        aria-controls="offcanvasExample">
+        <i id="cartIcon" class="bi bi-cart-fill p-1"></i>السلة
+      </a>
+    </div>
+  </nav>
+  <!-- capshan -->
+  <div class="row">
+    <div class="col p-0">
+      <div data-bs-ride="carousel" data-bs-interval="3000" id="carouselExampleCaptions"
+        class="carousel slide carousel-fade">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active cursel"
+            aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" class="cursel"
+            aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" class="cursel"
+            aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img
+              src="https://play-lh.googleusercontent.com/sz8nRz0V9eRwIhhGpMzKT4K0Ku-yoYKjC3c1UaMa8nFHoWALFeKlc_50bHsV3idzb8nw=w3840-h2160-rw"
+              class="d-block w-100" alt="...">
+            <div class="carousel-caption d-none d-md-block">
+              <h2>رفاهيتك تهمنا</h2>
+              <p>افضل موقع للتسوق بعملتك المحلية</p>
+              <button class="btn btn-primary"><a class="text-light" style="text-decoration: none;" href="#badge">تسوق الان</a></button>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="/laptop-background_1150-45597.jpg" class="d-block w-100" alt="...">
+            <div class="carousel-caption d-none d-md-block">
+              <h2>الجودة سمتنا</h2>
+              <p>كل ما تريده واكثر صيصلك حتى باب المنزل</p>
+              <button class="btn btn-primary">تسوق الان</button>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img
+              src="https://img.freepik.com/free-vector/seasonal-sale-discounts-presents-purchase-visiting-boutiques-luxury-shopping-price-reduction-promotional-coupons-special-holiday-offers-vector-isolated-concept-metaphor-illustration_335657-2766.jpg?semt=ais_user_personalization&w=740&q=80"
+              class="d-block w-100" alt="...">
+            <div class="carousel-caption d-none d-md-block">
+              <h2>اكثر الخصومات لدينا</h2>
+              <p>يتوفر لدينا خصومات على المنتجات بشكل كبير ماذا تنتظر!</p>
+              <button class="btn btn-primary">تسوق الان</button>
+            </div>
+          </div>
+        </div>
+        <button class=" carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+          data-bs-slide="prev">
+          <i class="fa-solid fa-angles-left"></i>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class=" carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+          data-bs-slide="next">
+          <i class="fa-solid fa-angles-right"></i>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <!-- offcanfas -->
+  <div style="transition: 0.3s;" class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasExample"
+    aria-labelledby="offcanvasExampleLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title p-2" id="offcanvasExampleLabel"> الطلبيات</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <div>
+        <div id="content" class="container">
+          <!-- card 1 -->
+          <div class="card" style="width: 18rem;">
+            <img
+              src="data:image/webp;base64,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"
+              class="card-img-top" alt="...">
+            <div class="card-body">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <h5 class="card-title">Hoodie مستورد خامة قطنية </h5>
+              <p class="card-text">هودي قطن ناعم ومريح، تصميم عصري دافئ يناسب الإطلالات اليومية والكاجوال بشكل مثالي.
+              </p>
+              <h5>140.0$</h5>
+              <!-- زر لفتح المودال -->
+              <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#myModal">
+                أتمام الشراء
+              </button>
+            </div>
+          </div>
+          <!-- card 2 -->
+          <div class="card" style="width: 18rem;">
+            <img
+              src="data:image/jpeg;base64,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"
+              class="card-img-top" alt="...">
+            <div class="card-body">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <h5 class="card-title">جاكيت بامب زنط رجالي كتالوج</h5>
+              <p class="card-text">جاكيت بمب أنيق ودافئ، بخامة فاخرة وتصميم مريح، مثالي لإطلالة عصرية وحماية من البرد.
+              </p>
+              <h5>230.0$</h5>
+              <!-- زر لفتح المودال -->
+              <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#myModal">
+                أتمام الشراء
+              </button>
+            </div>
+          </div>
+          <!-- card 3 -->
+          <div class="card" style="width: 18rem;">
+            <img
+              src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTAm5LFTcYME0353wHKpxRFwqGs__s8Kc3_Uy49NFUMxb6jjCODo2HMUl0VkrkqqHVY-2yFg9_U8x2F-8NzTtDsfm569UdzlxLjnq6FUvJgg51UuZ6h0H0DmsI6ODK22xDd_--N6fI&usqp=CAc"
+              class="card-img-top" alt="...">
+            <div class="card-body">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <h5 class="card-title">بنطلون Balenciaga قماش</h5>
+              <p class="card-text">بنطلون Balenciaga عصري، بخامة فاخرة وقصة مريحة، مع شعار مميز لإطلالة أنيقة وعصرية.
+              </p>
+              <h5>340.0$</h5>
+              <!-- زر لفتح المودال -->
+              <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#myModal">
+                أتمام الشراء
+              </button>
+            </div>
+          </div>
+          <!-- card 4 -->
+          <div class="card" style="width: 18rem;">
+            <img
+              src="data:image/jpeg;base64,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"
+              class="card-img-top" alt="...">
+            <div class="card-body">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <h5 class="card-title">تيشيرت رجالي كاجوال خامة مستوردة ناعمة </h5>
+              <p class="card-text">تيشيرت عصري بخامة ناعمة ومريحة، تصميم أنيق يناسب كل الإطلالات الكاجوال اليومية.</p>
+              <h5>88.00$</h5>
+              <!-- زر لفتح المودال -->
+              <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#myModal">
+                أتمام الشراء
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <!-- المودال -->
+  <div style="transition: 0.1s;" class="modal fade" id="myModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered"> <!-- هنا التمركز الرأسي -->
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">اتمام الشراء</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          هل انت متأكد من انك تريد اتمام الشراء
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">إغلاق</button>
+          <button type="button" class="btn btn-success success" data-bs-dismiss="modal">شراء</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- المنتجات -->
+  <div style="margin-top: 20%;" class="row">
+    <div class="details">
+      <div class="col">
+        <h2 id="badge" class="products">المنتجات</h2>
+      </div>
+      <!-- buttons -->
+      <div style="justify-content: center;display: flex;margin-top: 1%;" class="col button-group filter-button-group">
+        <button style="margin: 10px;" class="btn btn-primary btn-pro" data-filter="*">الكل</button>
+        <button style="margin: 10px;" class="btn btn-primary btn-pro" data-filter=".mostsales">الأكثر مبيعا</button>
+        <button style="margin: 10px;" class="btn btn-primary btn-pro" data-filter=".sem">السمات</button>
+        <button style="margin: 10px;" class="btn btn-primary btn-pro" data-filter=".new">الاحدث</button>
+        <button style="margin: 10px;" class="btn btn-primary btn-pro" data-filter=".dis">الخصومات</button>
+      </div>
+    </div>
+  </div>
+  <!-- ----------c a r d -------------- -->
+
+  <div class="container my-5">
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4 xgrid">
+
+      <!-- Card 1 -->
+      <div class="col dis">
+        <div id="cards1" class="card  h-100 shadow-sm ">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-zmrrpGvJqb4OGRXzodHAWMInO-hJUasVzA&s"
+            class="card-img-top" alt="">
+          <div class="card-body">
+            <h5 class="card-title"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></h5>
+            <p class="card-text">جاكيت بامب بتصميم عصري وخامة دافئة، يمنحك إطلالة شبابية أنيقة ومريحة في الأجواء
+              الباردة.</p>
+            <p><del>200.0$</del> 150.0$</p>
+            <button id="detailss1" type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#card1">
+              تفاصيل المنتج
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ========================================= -->
+      <!-- Card 2 -->
+      <div class="col sem">
+        <div id="cards2" class="card h-100 shadow-sm">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRxsZPM5OXQgO-m7JxHpi-0qhUlB7J0mx5NUjWP97hlNAxo-7Et8yzZg5bNR438k5sy-wePUe22GuxS5nzQbpSPmcf39AbFcG0YDL8Jo2nEPPKg6rg-YV_iioHwfReJezyVTH3Acw1R-4A&usqp=CAc"
+            class="card-img-top" alt="">
+          <div class="card-body">
+            <h5 class="card-title"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></h5>
+            <p class="card-text">جاكيت بولو بتصميم كلاسيكي أنيق وخامة مريحة، مناسب للإطلالات الكاجوال والرسمية الخفيفة.
+            </p>
+            <p>120.0$</p>
+            <button id="detailss2" type="button" class="btn btn-primary detailss" data-bs-toggle="modal" data-bs-target="#exampleModal">
+              تفاصيل المنتج
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ========================================= -->
+      <!-- Card 3 -->
+      <div class="col mostsales">
+        <div id="cards3" class="card h-100 shadow-sm">
+          <img
+            src="data:image/jpeg;base64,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"
+            class="card-img-top" alt="">
+          <div class="card-body">
+            <h5 class="card-title"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></h5>
+            <p class="card-text">بنطلون أوفر سايز قطن مريح بتصميم جذاب و عصري مناسب للإطلالات الكاجو اليومية.</p>
+            <p>150.0$</p>
+            <button id="detailss3" type="button" class="btn btn-primary detailss" data-bs-toggle="modal" data-bs-target="#card3">
+              تفاصيل المنتج
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- =========================== -->
+      <!-- Card 4 -->
+      <div class="col mostsales dis">
+        <div id="cards4" class="card h-100 shadow-sm">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQetyi9B-HIUG6LXQqkPOG-48RiId_GCpQYLRqE0oc5OuXQNTcuceqZ-JeOi6fJWVY7kcz7vhrvkOeheH7HFnq7vDf9lJzajJm_4dwiwZ_ehyZii7W-ndLs3pwIP1fYF8eZEj_oRRc_&usqp=CAc"
+            class="card-img-top" alt="">
+          <div class="card-body">
+            <h5 class="card-title"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></h5>
+            <p class="card-text">بنطلون أوفر سايز قطن بقصّة واسعة بتصميم جذاب وخامة عالية الجودة لراحة وأناقة طوال
+              اليوم.</p>
+            <p><del>130.0$</del> 99.00$</p>
+            <!-- Button trigger modal -->
+            <button id="detailss4" type="button" class="btn btn-primary detailss" data-bs-toggle="modal" data-bs-target="#card4">
+              تفاصيل المنتج
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ======================== -->
+      <!-- Card 5 -->
+      <div class="col dis">
+        <div id="cards5" class="card h-100 shadow-sm">
+          <img
+            src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTrCaih5nUHAH6Uf5sX2wWBvp76wQ4raKsmFgKeqP60ltSytCVSIoRsI99_0qfEODceNRyx1ZhiLIdIORupyXOTSY989BC9ukEe87AcotMydF5GQjwNRSI3Yn6mgTNfF24xX_eCDA&usqp=CAc"
+            class="card-img-top" alt="">
+          <div class="card-body">
+            <h5 class="card-title"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></h5>
+            <p class="card-text"> كوتشي Balenciaga شبابي ترندي مثالي للمناسبات والحفلات بتصميم جذاب </p>
+            <p><del>350.0$</del> 300.0$</p>
+            <button id="detailss5" type="button" class="btn btn-primary detailss" data-bs-toggle="modal" data-bs-target="#card5">
+              تفاصيل المنتج
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ======================== -->
+      <!-- Card 6 -->
+      <div class="col new sem">
+        <div id="cards6" class="card h-100 shadow-sm">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcR12OPfqStlfHs8PnRYOZwHm_RqX__XNCnCTBsh5pyME5f3bpa9p_qiwPgGSj6hVUubCaixcKcidfb8t-pARcEpeiWsiaPS1c1UPRcZncADXsrTtle9Dauifo-D8R-yAcWFSYyf34TutQ&usqp=CAc"
+            class="card-img-top" alt="">
+          <div class="card-body">
+            <h5 class="card-title"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></h5>
+            <p class="card-text">بلوزة أنيقة بخامة ناعمة وتصميم عصري، مناسبة للإطلالات الكاجوال والخروجات</p>
+            <p>110.0$</p>
+            <button id="detailss6" type="button" class="btn btn-primary detailss" data-bs-toggle="modal" data-bs-target="#card6">
+              تفاصيل المنتج
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ======================== -->
+      <!-- Card 7 -->
+      <div class="col new dis">
+        <div id="cards7" class="card h-100 shadow-sm">
+          <img
+            src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQDJDmEaiF7D8u2TfNWIAzYlGJsokksIh7JezmdtAkhCc0vgo_4aP644YjuoLdB7qAbZsa7opt1iFqOJAFBczPNMfE9jB3HQfqps-8hAAtD_a7rbPflIMnY7qcz8Tb-KYzrysMobgDp-g&usqp=CAc"
+            class="card-img-top" alt="">
+          <div class="card-body">
+            <h5 class="card-title"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></h5>
+            <p class="card-text">جاكيت نسائي فرو دافئ وفاخر، يمنحك إطلالة أنيقة وراحة مثالية في الأيام الباردة.</p>
+            <p><del>140.0$</del> 100.0$</p>
+            <button id="detailss7" type="button" class="btn btn-primary detailss" data-bs-toggle="modal" data-bs-target="#card7">
+              تفاصيل المنتج
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ======================== -->
+      <!-- Card 8 -->
+      <div class="col mostsales">
+        <div id="cards8" class="card h-100 shadow-sm">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTI6kdtKIID_XpHzWtiuoRE3WTxnNrNEogjw7kX8swQTf-92H4SvwQ2HxctLRliMT4m8mGfv5HHWn11tSN1Td4bbGnMs_4I3wqnAZEIjpgXD3MHN9OgP8gqClNvlkMEpAdGo8W6Fg&usqp=CAc"
+            class="card-img-top" alt="">
+          <div class="card-body">
+            <h5 class="card-title"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></h5>
+            <p class="card-text">طقم كامل مريح وعصري، هودي دافئ مع بنطلون أنيق لإطلالة كاجوال كاملة ومميزة.</p>
+            <p>400.0$</p>
+            <button id="detailss8" type="button" class="btn btn-primary detailss" data-bs-toggle="modal" data-bs-target="#card8">
+              تفاصيل المنتج
+            </button>
+          </div>
+        </div>
+      </div>
+      </div>
+      <!-- =========================== -->
+             <!-- Modal 1 -->
+      <div class="modal fade card-model" id="card1" tabindex="-1" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h1 class="modal-title fs-5" id="exampleModalLabel">تفاصيل المنتج</h1>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <div class="row">
+                <div class="col">
+                  <h3>جاكيت بامب</h3>
+                  <p>جاكيت بامب بتصميم عصري وخامة دافئة، يمنحك إطلالة شبابية أنيقة ومريحة في الأجواء الباردة.</p>
+                  <p>السعر : 150$</p>
+                </div>
+                <div class="col">
+                  <!-- caoursel -->
+                  <div id="carouselExample" class="carousel slide carousel-project">
+                    <div class="carousel-inner">
+                      <div class="carousel-item active">
+                        <img style="object-fit: cover;height: 300px;width: 100%;"
+                          src="https://dottjeans.com/cdn/shop/files/1545_brown_4.jpg?v=1759431200" class="d-block w-100"
+                          alt="...">
+                      </div>
+                      <div class="carousel-item">
+                        <img style="object-fit: cover;height: 300px;width: 100%;"
+                          src="https://a0.cdn.hhv.de/items/images/generated/970x970/01304/1304232/4-gramicci-down-puffer-hooded-jacket-brown.webp"
+                          class="d-block w-100" alt="...">
+                      </div>
+                      <div class="carousel-item">
+                        <img style="object-fit: cover;height: 300px;width: 100%;"
+                          src="https://stengeg.com/cdn/shop/files/steng86728.jpg?v=1763393451&width=2850"
+                          class="d-block w-100"
+                          alt="https://a0.cdn.hhv.de/items/images/generated/970x970/01304/1304232/4-gramicci-down-puffer-hooded-jacket-brown.webp">
+                      </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample"
+                      data-bs-slide="prev">
+                      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                      <i class="fa-solid fa-angles-left"></i>
+                      <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample"
+                      data-bs-slide="next">
+                      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                      <i class="fa-solid fa-angles-right"></i>
+                      <span class="visually-hidden">Next</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">الغاء</button>
+              <button type="button" onclick="cards1()" class="btn btn-primary ok" data-bs-dismiss="modal">أضف الى السلة <i
+                  class="fa-solid fa-cart-shopping"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Modal 2 -->
+      <div class="modal fade card-model" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h1 class="modal-title fs-5" id="exampleModalLabel">تفاصيل المنتج</h1>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <div class="row">
+
+                <div class="col">
+                  <h2>جاكيت بولو</h2>
+                  <p>جاكيت بولو بتصميم كلاسيكي أنيق وخامة مريحة، مناسب للإطلالات الكاجوال والرسمية الخفيفة</p>
+                  <p>السعر : 120.0$</p>
+                </div>
+
+                <div class="col">
+                  <div id="card2" class="carousel slide carousel-project">
+                    <div class="carousel-inner">
+                      <div class="carousel-item active">
+                        <img style="object-fit: cover;height: 300px;width: 100%;"
+                          src="https://xcdn.next.co.uk/common/items/default/default/itemimages/3_4Ratio/product/lge/F08574s.jpg?im=Resize,width=750"
+                          alt="...">
+                      </div>
+                      <div class="carousel-item">
+                        <img style="object-fit: cover;height: 300px;width: 100%;"
+                          src="https://m.media-amazon.com/images/G/01/Shopbop/p/prod/products/frame/frame330731bfbe/frame330731bfbe_1764186361076_2-0._QL90_UX564_.jpg"
+                          class="d-block w-100" alt="...">
+                      </div>
+                      <div class="carousel-item">
+                        <img style="object-fit: cover;height: 300px;width: 100%;"
+                          src="https://frame-store.com/cdn/shop/files/MP26KSW010_HGRY_2007_sweater-front-image.jpg?v=1762829022&width=1000"
+                          class="d-block w-100"
+                          alt="https://a0.cdn.hhv.de/items/images/generated/970x970/01304/1304232/4-gramicci-down-puffer-hooded-jacket-brown.webp">
+                      </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#card2" data-bs-slide="prev">
+                      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                      <i class="fa-solid fa-angles-left"></i>
+                      <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#card2" data-bs-slide="next">
+                      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                      <i class="fa-solid fa-angles-right"></i>
+                      <span class="visually-hidden">Next</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">الغاء</button>
+              <button type="button" onclick="cards2()" class="btn btn-primary ok" data-bs-dismiss="modal">أضف الى السلة <i
+                  class="fa-solid fa-cart-shopping"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+            <!-- Modal 3 -->
+      <div class="modal fade card-model" id="card3" tabindex="-1" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h1 class="modal-title fs-5" id="exampleModalLabel">تفاصيل المنتج</h1>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <div class="row">
+
+                <div class="col">
+                  <h2>بنطلون جينز باجي</h2>
+                  <p>بنطلون أوفر سايز قطن مريح بتصميم جذاب و عصري مناسب للإطلالات الكاجو اليومية.</p>
+                  <p>السعر : 150.0$</p>
+                </div>
+
+                <div class="col">
+                  <div id="cardd3" class="carousel slide carousel-project">
+                    <div class="carousel-inner">
+                      <div class="carousel-item active">
+                        <img style="object-fit: cover;height: 300px;width: 100%;"
+                          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIBo-jEnjEV8lmW06Jj8LvIUTUSDgZTibO9g&s"
+                          alt="...">
+                      </div>
+                      <div class="carousel-item">
+                        <img style="object-fit: cover;height: 300px;width: 100%;"
+                          src="https://navy-eg.com/cdn/shop/files/DSC07029Large.jpg?v=1734911815" class="d-block w-100"
+                          alt="...">
+                      </div>
+                      <div class="carousel-item">
+                        <img style="object-fit: cover;height: 300px;width: 100%;"
+                          src="https://m.media-amazon.com/images/I/813Su6XW0bL._AC_UY1100_.jpg">
+                      </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#cardd3" data-bs-slide="prev">
+                      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                      <i class="fa-solid fa-angles-left"></i>
+                      <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#cardd3" data-bs-slide="next">
+                      <i class="fa-solid fa-angles-right"></i><span class="carousel-control-next-icon"
+                        aria-hidden="true"></span>
+                      <span class="visually-hidden">Next</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">الغاء</button>
+              <button type="button" onclick="cards3()" class="btn btn-primary ok" data-bs-dismiss="modal">أضف الى السلة <i
+                  class="fa-solid fa-cart-shopping"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal 4 -->
+      <div class="modal fade card-model" id="card4" tabindex="-1" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h1 class="modal-title fs-5" id="exampleModalLabel">تفاصيل المنتج</h1>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <div class="row">
+
+                <div class="col">
+                  <h2>بنطلون أوفر سايز</h2>
+                  <p>بنطلون أوفر سايز قطن بقصّة واسعة بتصميم جذاب وخامة عالية الجودة لراحة وأناقة طوال اليوم.</p>
+                  <p>السعر : 99.00$</p>
+                </div>
+
+                <div class="col">
+                  <div id="cardd5" class="carousel slide carousel-project">
+                    <div class="carousel-inner">
+                      <div class="carousel-item active">
+                        <img style="object-fit: cover;height: 300px;width: 100%;"
+                          src="https://townteam.com/cdn/shop/files/SWP26SEPW24646TM1-Black_1880x.jpg?v=1766403078"
+                          alt="...">
+                      </div>
+                      <div class="carousel-item">
+                        <img style="object-fit: cover;height: 300px;width: 100%;"
+                          src="https://image.msscdn.net/thumbnails/images/goods_img/20240304/3919972/3919972_17400445205693_big.jpg"
+                          class="d-block w-100" alt="...">
+                      </div>
+                      <div class="carousel-item">
+                        <img style="object-fit: cover;height: 300px;width: 100%;"
+                          src="https://townteam.com/cdn/shop/files/SWP26SEPW24646TM1-Black_1880x.jpg?v=1766403078">
+                      </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#cardd5" data-bs-slide="prev">
+                      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                      <i class="fa-solid fa-angles-left"></i>
+                      <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#cardd5" data-bs-slide="next">
+                      <i class="fa-solid fa-angles-right"></i><span class="carousel-control-next-icon"
+                        aria-hidden="true"></span>
+                      <span class="visually-hidden">Next</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">الغاء</button>
+              <button type="button" onclick="cards4()" class="btn btn-primary ok" data-bs-dismiss="modal">أضف الى السلة <i
+                  class="fa-solid fa-cart-shopping"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal 5 -->
+      <div class="modal fade card-model" id="card5" tabindex="-1" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h1 class="modal-title fs-5" id="exampleModalLabel">تفاصيل المنتج</h1>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <div class="row">
+
+                <div class="col">
+                  <h2>كوتشي Balenciaga</h2>
+                  <p>كوتشي Balenciaga شبابي ترندي مثالي للمناسبات والحفلات بتصميم جذاب.</p>
+                  <p>السعر : 300.0$</p>
+                </div>
+
+                <div class="col">
+                  <div id="carddd5" class="carousel slide carousel-project">
+                    <div class="carousel-inner">
+                      <div class="carousel-item active">
+                        <img style="object-fit: cover;height: 300px;width: 100%;"
+                          src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHVMbmfgYmc2lI8MkexcW_YRVOqHxtX8WPbKY7qPTQhRnvPZyh"
+                          alt="...">
+                      </div>
+                      <div class="carousel-item">
+                        <img style="object-fit: cover;height: 300px;width: 100%;"
+                          src="https://i.ebayimg.com/images/g/274AAOSw~rtoSKui/s-l1200.jpg" class="d-block w-100"
+                          alt="...">
+                      </div>
+                      <div class="carousel-item">
+                        <img style="object-fit: cover;height: 300px;width: 100%;"
+                          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXNw6ERaNtTlFV_GdLkyhsxWB0RmvlcFTZIw&s">
+                      </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carddd5" data-bs-slide="prev">
+                      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                      <i class="fa-solid fa-angles-left"></i>
+                      <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carddd5" data-bs-slide="next">
+                      <i class="fa-solid fa-angles-right"></i><span class="carousel-control-next-icon"
+                        aria-hidden="true"></span>
+                      <span class="visually-hidden">Next</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">الغاء</button>
+              <button type="button" onclick="cards5()" class="btn btn-primary ok" data-bs-dismiss="modal">أضف الى السلة <i
+                  class="fa-solid fa-cart-shopping"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal 6 -->
+      <div class="modal fade card-model" id="card6" tabindex="-1" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h1 class="modal-title fs-5" id="exampleModalLabel">تفاصيل المنتج</h1>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <div class="row">
+
+                <div class="col">
+                  <h2>بلوزة أنيقة</h2>
+                  <p> بلوزة أنيقة بخامة ناعمة وتصميم عصري، مناسبة للإطلالات الكاجول والخروجات</p>
+                  <p>السعر : 110.0$</p>
+                </div>
+
+                <div class="col">
+                  <div id="cardd6" class="carousel slide carousel-project">
+                    <div class="carousel-inner">
+                      <div class="carousel-item active">
+                        <img style="object-fit: cover;height: 300px;width: 100%;"
+                          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZBPTplmTNTfxStbclgaiqNo3HOHeCEpetM0e2Im2-gJnFFKcK"
+                          alt="...">
+                      </div>
+                      <div class="carousel-item">
+                        <img style="object-fit: cover;height: 300px;width: 100%;"
+                          src="https://5thave-img-cdn.beyondstyle.us/pf/fa0ac2e8-ae8d-39aa-b5d9-1ae827822657.jpg?x-oss-process=style/s1"
+                          class="d-block w-100" alt="...">
+                      </div>
+                      <div class="carousel-item">
+                        <img style="object-fit: cover;height: 300px;width: 100%;"
+                          src="https://cdna.lystit.com/photos/miinto/e9df5f27/max-mara-Green-Blouses.jpeg">
+                      </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#cardd6" data-bs-slide="prev">
+                      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                      <i class="fa-solid fa-angles-left"></i>
+                      <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#cardd6" data-bs-slide="next">
+                      <i class="fa-solid fa-angles-right"></i><span class="carousel-control-next-icon"
+                        aria-hidden="true"></span>
+                      <span class="visually-hidden">Next</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">الغاء</button>
+              <button type="button" onclick="cards6()" class="btn btn-primary ok" data-bs-dismiss="modal">أضف الى السلة <i
+                  class="fa-solid fa-cart-shopping"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal 7 -->
+      <div class="modal fade card-model" id="card7" tabindex="-1" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h1 class="modal-title fs-5" id="exampleModalLabel">تفاصيل المنتج</h1>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <div class="row">
+
+                <div class="col">
+                  <h2>جاكيت فرو</h2>
+                  <p> جاكيت نسائي فرو دافئ وفاخر، يمنحك إطلالة أنيقة وراحة مثالية في الأيام الباردة.</p>
+                  <p>السعر : 100.0$</p>
+                </div>
+
+                <div class="col">
+                  <div id="cardd7" class="carousel slide carousel-project">
+                    <div class="carousel-inner">
+                      <div class="carousel-item active">
+                        <img style="object-fit: cover;height: 300px;width: 100%;"
+                          src="https://m.media-amazon.com/images/I/51x8DV9ObtL._AC_SR175,263_QL70_.jpg" alt="...">
+                      </div>
+                      <div class="carousel-item">
+                        <img style="object-fit: cover;height: 300px;width: 100%;"
+                          src="https://f.nooncdn.com/p/pzsku/Z56E4C7AE2AFA1DF3CDF3Z/45/1763585811/2bf023de-241a-4499-bcbf-1b4cdede971b.jpg?width=320"
+                          class="d-block w-100" alt="...">
+                      </div>
+                      <div class="carousel-item">
+                        <img style="object-fit: cover;height: 300px;width: 100%;"
+                          src="https://f.nooncdn.com/p/pzsku/Z56E4C7AE2AFA1DF3CDF3Z/45/1763585741/61fde9b5-daef-42ac-98e9-f2995e033e66.jpg?width=800">
+                      </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#cardd7" data-bs-slide="prev">
+                      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                      <i class="fa-solid fa-angles-left"></i>
+                      <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#cardd7" data-bs-slide="next">
+                      <i class="fa-solid fa-angles-right"></i><span class="carousel-control-next-icon"
+                        aria-hidden="true"></span>
+                      <span class="visually-hidden">Next</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">الغاء</button>
+              <button onclick="cards7()" type="button" class="btn btn-primary ok" data-bs-dismiss="modal">أضف الى السلة <i
+                  class="fa-solid fa-cart-shopping"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal 8 -->
+      <div class="modal fade card-model" id="card8" tabindex="-1" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h1 class="modal-title fs-5" id="exampleModalLabel">تفاصيل المنتج</h1>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <div class="row">
+
+                <div class="col">
+                  <h2>طقم كامل</h2>
+                  <p> طقم كامل مريح وعصري، هودي دافئ مع بنطلون أنيق لإطلالة كاجوال كاملة ومميزة.</p>
+                  <p>السعر : 400.0$</p>
+                </div>
+
+                <div class="col">
+                  <div id="cardd8" class="carousel slide carousel-project">
+                    <div class="carousel-inner">
+                      <div class="carousel-item active">
+                        <img style="object-fit: cover;height: 300px;width: 100%;"
+                          src="https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/22/6438331/1.jpg?1836"
+                          alt="...">
+                      </div>
+                      <div class="carousel-item">
+                        <img style="object-fit: cover;height: 300px;width: 100%;"
+                          src="https://applemintandcocoa.com/cdn/shop/files/727E52C7-91DF-458E-A586-16EB263B1FCE.png?v=1736173252&width=533"
+                          class="d-block w-100" alt="...">
+                      </div>
+                      <div class="carousel-item">
+                        <img style="object-fit: cover;height: 300px;width: 100%;" src="31DsFr8AT4L._AC_SY445_.jpg">
+                      </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#cardd8" data-bs-slide="prev">
+                      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                      <i class="fa-solid fa-angles-left"></i>
+                      <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#cardd8" data-bs-slide="next">
+                      <i class="fa-solid fa-angles-right"></i><span class="carousel-control-next-icon"
+                        aria-hidden="true"></span>
+                      <span class="visually-hidden">Next</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">الغاء</button>
+              <button type="button" onclick="cards8()" class="btn btn-primary ok" data-bs-dismiss="modal">أضف الى السلة <i
+                  class="fa-solid fa-cart-shopping"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  <!-- ------------------------------ -->
+  <!-- تواصل معنا -->
+  <div class="container-fluid  contentMe">
+    <div class="row">
+      <div class="col">
+        <h1
+          style="width: fit-content;margin: auto;color: rgba(5, 99, 214, 0.591);border-bottom: 7px solid ;font-weight: 700;"
+          class=" border-danger p-3">تواصل معنا</h1>
+      </div>
+    </div>
+    <div class="row">
+      <p
+        style="width: 50%;margin: auto;text-align: center;margin-top: 2%;font-weight: 600;color: rgba(42, 139, 251, 0.841);">
+        يقدم لكم موقعنا تجربه فريده من نوعها في عالم التسوق معنا تسوق الاكتروني ممتع وسهل الاستخدام عند الحاجه الى
+        الشراء اي نوع من المنتجات</p>
+    </div>
+    <div class="contener input">
+      <form>
+        <div class="input-group mb-3">
+          <button class="btn btn-outline-secondary" type="submit" id="button-addon1">أشترك معنا</button>
+          <input required type="email" class="inputs" placeholder="البريد الالكتروني"
+            aria-label="Example text with button addon" aria-describedby="button-addon1">
+        </div>
+      </form>
+    </div>
+  </div>
+
+
+  <div class="container contact">
+    <form>
+      <h1>طلبية خاصة</h1>
+      <div class="row">
+        <div class="col">
+          <label for="name">الاسم</label>
+          <input required type="text" name="" id="name">
+        </div>
+        <div class="col">
+          <label for="email">البريد الالكتروني</label>
+          <input required type="email" name="" id="email">
+        </div>
+      </div>
+      <div class="row">
+        <div class="col">
+          <label for="email">رقم التلفون</label>
+          <input style="text-align: end;" required type="tel" name="" id="email">
+        </div>
+        <div class="col">
+          <label for="text">عنوان الرسالة</label>
+          <input required type="text" name="" id="text">
+        </div>
+      </div>
+      <div class="row">
+        <div class="col details">
+          <label for="list-bey">تفاصيل الطلبية</label>
+          <input required type="text" name="" id="list-bey">
+        </div>
+      </div>
+      <button type="submit" class="btn btn-primary">أرسال</button>
+
+    </form>
+  </div>
+
+  <!-- القوائم -->
+  <div style="flex-direction: column;" class="container d-flex container-list">
+    <div class="title">
+      <h1
+        style="margin: auto;padding-bottom: 15px;border-bottom: 5px solid red;width: fit-content;color: rgba(0, 140, 255, 0.743);">
+        المنتجات الاكثر طلبا</h1>
+    </div>
+    <div class="row project-list">
+
+      <div class="col">
+        <h1>الاكثر تقيما</h1>
+        <div class="content">
+          <!-- <-- card 1 -->
+          <div class="card-list">
+            <img class="img-list"
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-zmrrpGvJqb4OGRXzodHAWMInO-hJUasVzA&s" alt="">
+            <div class="details">
+              <h3>جاكيت بامب</h3>
+              <h3><del>200$</del> 150$</h3>
+              <p>جاكيت بامب بتصميم عصري وخامة دافئة،<br> يمنحك إطلالة شبابية أنيقة ومريحة في الأجواء الباردة.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="content">
+          <!-- card 1 -->
+          <div class="card-list">
+            <img class="img-list"
+              src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQetyi9B-HIUG6LXQqkPOG-48RiId_GCpQYLRqE0oc5OuXQNTcuceqZ-JeOi6fJWVY7kcz7vhrvkOeheH7HFnq7vDf9lJzajJm_4dwiwZ_ehyZii7W-ndLs3pwIP1fYF8eZEj_oRRc_&usqp=CAc"
+              alt="">
+            <div class="details">
+              <h3>بنطلون أوفر سايز</h3>
+              <h3><del>130$</del> 99$</h3>
+              <p>بنطلون أوفر سايز قطن بقصّة واسعة بتصميم جذاب وخامة عالية الجودة لراحة وأناقة طوال اليوم.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="content">
+          <!-- card 1  -->
+          <div class="card-list">
+            <img class="img-list"
+              src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTI6kdtKIID_XpHzWtiuoRE3WTxnNrNEogjw7kX8swQTf-92H4SvwQ2HxctLRliMT4m8mGfv5HHWn11tSN1Td4bbGnMs_4I3wqnAZEIjpgXD3MHN9OgP8gqClNvlkMEpAdGo8W6Fg&usqp=CAc"
+              alt="">
+            <div class="details">
+              <h3>طقم كامل</h3>
+              <h3>400$</h3>
+              <p>طقم كامل مريح وعصري، هودي دافئ مع بنطلون أنيق لإطلالة كاجوال كاملة ومميزة.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="content">
+          <!-- card 1  -->
+          <div class="card-list">
+            <img class="img-list"
+              src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQDJDmEaiF7D8u2TfNWIAzYlGJsokksIh7JezmdtAkhCc0vgo_4aP644YjuoLdB7qAbZsa7opt1iFqOJAFBczPNMfE9jB3HQfqps-8hAAtD_a7rbPflIMnY7qcz8Tb-KYzrysMobgDp-g&usqp=CAc"
+              alt="">
+            <div class="details">
+              <h3>جاكيت نسائي فرو</h3>
+              <h3><del>200$</del> 150$</h3>
+              <p>جاكيت نسائي فرو دافئ وفاخر، يمنحك إطلالة أنيقة وراحة مثالية في الأيام الباردة.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ----------------------------------------------- -->
+
+      <div class="col">
+        <h1>الاكثر مبيعا</h1>
+        <div class="content">
+          <!-- <-- card 1 -->
+          <div class="card-list">
+            <img class="img-list"
+              src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTI6kdtKIID_XpHzWtiuoRE3WTxnNrNEogjw7kX8swQTf-92H4SvwQ2HxctLRliMT4m8mGfv5HHWn11tSN1Td4bbGnMs_4I3wqnAZEIjpgXD3MHN9OgP8gqClNvlkMEpAdGo8W6Fg&usqp=CAc"
+              alt="">
+            <div class="details">
+              <h3>طقم كامل</h3>
+              <h3>400$</h3>
+              <p>طقم كامل مريح وعصري، هودي دافئ مع بنطلون أنيق لإطلالة كاجوال كاملة ومميزة..</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="content">
+          <!-- card 1 -->
+          <div class="card-list">
+            <img class="img-list"
+              src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcR12OPfqStlfHs8PnRYOZwHm_RqX__XNCnCTBsh5pyME5f3bpa9p_qiwPgGSj6hVUubCaixcKcidfb8t-pARcEpeiWsiaPS1c1UPRcZncADXsrTtle9Dauifo-D8R-yAcWFSYyf34TutQ&usqp=CAc"
+              alt="">
+            <div class="details">
+              <h3>بلوزة أنيقة</h3>
+              <h3>110$</h3>
+              <p>بلوزة أنيقة بخامة ناعمة وتصميم عصري، مناسبة للإطلالات الكاجوال والخروجات</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="content">
+          <!-- card 1  -->
+          <div class="card-list">
+            <img class="img-list"
+              src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQetyi9B-HIUG6LXQqkPOG-48RiId_GCpQYLRqE0oc5OuXQNTcuceqZ-JeOi6fJWVY7kcz7vhrvkOeheH7HFnq7vDf9lJzajJm_4dwiwZ_ehyZii7W-ndLs3pwIP1fYF8eZEj_oRRc_&usqp=CAc"
+              alt="">
+            <div class="details">
+              <h3>بنطلون أوفر سايز</h3>
+              <h3><del>130$</del> 99$</h3>
+              <p>بنطلون أوفر سايز قطن بقصّة واسعة بتصميم جذاب وخامة عالية الجودة لراحة وأناقة طوال اليوم.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="content">
+          <!-- card 1  -->
+          <div class="card-list">
+            <img class="img-list"
+              src="https://images-eu.ssl-images-amazon.com/images/I/31BEz+L58YL._AC_UL165_SR165,165_.jpg" alt="">
+            <div class="details">
+              <h3>طقم بيجامي شتوي</h3>
+              <h3>470$</h3>
+              <p>طقم بيجامة شتوي للأولاد بخمه مبطن ميلتون مريح ومناسب شتوي البارد - طقم قطعتين متعدد الالوان</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <h1>العروض</h1>
+        <div class="content">
+          <!-- <-- card 1 -->
+          <div class="card-list">
+            <img class="img-list" id="imga"
+              src="https://images-eu.ssl-images-amazon.com/images/I/31WCZow5suL._AC_UL165_SR165,165_.jpg" alt="">
+            <div class="details">
+              <h3>هودي نسائي</h3>
+              <h3><del>250$</del> 180$</h3>
+              <p>هودي نسائي برقبه داخلية  لإطلالة كاجوال كاملة ومميزة..</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="content">
+          <!-- card 1 -->
+          <div class="card-list">
+            <img class="img-list"
+              src="https://images-eu.ssl-images-amazon.com/images/I/41ZSE5pQTKL._AC_UL165_SR165,165_.jpg" alt="">
+            <div class="details">
+              <h3>سويت شيرت</h3>
+              <h3><del>600$</del> 450$</h3>
+              <P>سويت شيرت بغطاء رأس وسحاب للجنسين من Printonline (M) - أسود</P>
+            </div>
+          </div>
+        </div>
+
+        <div class="content">
+          <!-- card 1  -->
+          <div class="card-list">
+            <img class="img-list"
+              src="https://images-eu.ssl-images-amazon.com/images/I/61yO-XNNhIL._AC_UL165_SR165,165_.jpg" alt="">
+            <div class="details">
+              <h3>هودي Dark مستورد</h3>
+              <h3><del>999$</del> 800$</h3>
+              <p>هودي قطني فاخر كبير الحجم بتصميمات مصرية | هودي مافيش فايدة الفاخر</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="content">
+          <!-- card 1  -->
+          <div class="card-list">
+            <img class="img-list"
+              src="https://images-eu.ssl-images-amazon.com/images/I/61JITInF1vL._AC_UL165_SR165,165_.jpg" alt="">
+            <div class="details">
+              <h3>هودي مونستر مستورد</h3>
+              <h3><del>1300$</del> 1030$</h3>
+              <P>هودي رجالي واسع بشعار مونستر إنرجي، سويت شيرت شتوي مريح بأكمام طويلة</P>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ------------------- -->
+  <hr>
+  <div style="text-align: center;" class="container">
+    <div style="margin-top: 5%;" class="button">
+      <div style="display: flex;gap: 5px;justify-content: center;" class="btns">      <button style="padding: 10px 5px;" data-bs-toggle="modal" data-bs-target="#btn" class="btn btn-danger">سياسات
+        الخدمه</button>
+      <button data-bs-toggle="offcanvas" data-bs-target="#offcanvasExample" type="button" id="btns"
+        style="width: 300px;padding-right: 20px;padding-left: 20px;text-align: center;padding-top: 10px;padding-bottom: 10px;"
+        class="btn btn-dark">السلة <i class="bi bi-cart normal"></i>
+        <i class="bi bi-cart-fill hover"></i></button></div>
+
+
+      <!-- model -->
+      <div style="height: 50vh;margin-top: 15%;transition: 0.3s;" class="modal fade" id="btn" tabindex="-1"
+        aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h1 class="modal-title fs-5" id="exampleModalLabel">سياسات الخصوصيه</h1>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div style="text-align: start;" class="modal-body">
+              <h2>جمع المعلومات</h2>
+              <p>
+                نقوم بجمع بعض المعلومات عند
+              <ol>
+                <li>إنشاء حساب جديد</li>
+                <li>إتمام عملية شراء</li>
+                <li>الاشتراك في النشرة البريدية</li>
+                <li>التواصل معنا</li>
+                <h5>وتشمل:</h5>
+                <li>الاسم الكامل</li>
+                <li>البريد الإلكتروني</li>
+                <li>رقم الهاتف</li>
+                <li>عنوان الشحن</li>
+                <li>بيانات الدفع (لا يتم تخزين بيانات البطاقة البنكية على خوادمنا)</li>
+                <hr>
+                <h2> استخدام المعلومات</h2>
+                <p>نستخدم البيانات من أجل:</p>
+                <li>تنفيذ الطلبات وشحن المنتجات</li>
+                <li>تحسين تجربة المستخدم</li>
+                <li>إرسال العروض والتحديثات</li>
+                <li>خدمة العملاء والدعم الفني</li>
+                <hr>
+                <h2>حماية المعلومات</h2>
+                <p>نلتزم بحماية بياناتك باستخدام:</p>
+                <li>أنظمة تشفير آمنة (SSL)</li>
+                <li>خوادم محمية</li>
+                <li>عدم مشاركة البيانات مع أي طرف ثالث بدون إذن</li>
+                <hr>
+                <h2>مشاركة البيانات</h2>
+                <p>لا نقوم ببيع أو تأجير معلوماتك الشخصية.
+                  قد نشارك بعض البيانات فقط مع:</p>
+                <li>شركات الشحن لتوصيل الطلبات</li>
+                <li>بوابات الدفع لإتمام المعاملات</li>
+                <hr>
+                <h2>ملفات تعريف الارتباط (Cookies)</h2>
+                <p>نستخدم ملفات تعريف الارتباط من أجل:</p>
+                <li>تحسين الأداء</li>
+                <li>حفظ تفضيلات المستخدم</li>
+                <li>يمكنك تعطيلها من إعدادات المتصفح.</li>
+                <hr>
+                <h2>حقوق المستخدم</h2>
+                <p>يحق لك:</p>
+                <li>طلب تعديل بياناتك</li>
+                <li>طلب حذف حسابك</li>
+                <li>الاستفسار عن كيفية استخدام بياناتك</li>
+                <hr>
+                <h2>التعديلات على السياسة</h2>
+                <li>يحق لنا تحديث سياسة الخصوصية عند الحاجة، وسيتم نشر أي تحديثات على هذه الصفحة.</li>
+                <hr>
+                <h2>التواصل معنا</h2>
+                <p>إذا كان لديك أي استفسار بخصوص سياسة الخصوصية، يمكنك التواصل معنا عبر:</p>
+                <li>البريد الإلكتروني: example@email.com</li>
+                <li>رقم الهاتف: 01000000000</li>
+              </ol>
+              </p>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-primary" data-bs-dismiss="modal">فهمت</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="Privacy">
+      <h3
+        style="font-weight: 700;padding: 15px;color: red;width: fit-content;margin: auto;margin-top: 10px;margin-bottom: 10px;">
+        سياسه ارجاع المنتجات </h3>
+      <h5 data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="false" aria-controls="collapseExample"
+        style="padding: 20px 0;cursor: pointer;margin: 0;border-bottom: 1px solid white;" class="bg-primary text-light">
+        مدة استرجاع المنتج <i class="bi bi-chevron-down"></i></h5>
+
+      <!-- collapse 1 -->
+      <div style="transition: 0.3s;" class="collapse" id="collapse1">
+        <div class="card card-body">
+          مدة الاسترجاع يحق للعميل طلب استرجاع أو استبدال المنتج خلال 14 يومًا من تاريخ الاستلام، بشرط أن يكون المنتج في
+          حالته الأصلية.
+        </div>
+      </div>
+
+      <h5 data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapseExample"
+        style="margin: 0;padding: 20px 0;cursor: pointer;border-bottom: 1px solid white;" class="bg-primary text-light">
+        سياسه الاحتفاظ بالعلبة <i class="bi bi-chevron-down"></i></h5>
+      <!-- collapse 2 -->
+      <div style="transition: 0.3s;" class="collapse" id="collapse2">
+        <div class="card card-body">
+          <ol style="text-align: start;">
+            <li>يجب الاحتفاظ بالعلبة الأصلية والتغليف الكامل للمنتج في حال الرغبة بالاسترجاع.</li>
+            <li>أي تلف في العلبة الأصلية قد يؤدي إلى رفض طلب الاسترجاع.</li>
+            <li>يجب إرجاع جميع الملحقات، الكتالوجات، الضمان، وأي هدايا مرفقة.</li>
+          </ol>
+        </div>
+      </div>
+
+      <h5 data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapseExample"
+        style="margin: 0;padding: 20px 0;cursor: pointer;" class="bg-primary text-light">سياسه تقييم المنتجات <i
+          class="bi bi-chevron-down"></i></h5>
+      <!-- collapse 3 -->
+      <div style="transition: 0.3s;" class="collapse" id="collapse3">
+        <div class="card card-body">
+          <p>يحق للعملاء الذين قاموا بشراء المنتج فقط إضافة تقييم ومراجعة.</p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+<!-- ---------------خدماتنا----------------- -->
+<div style="margin-top: 10%;align-items: center;gap: 60px;display: flex;flex-direction: column;" class="container container-animation text-center">
+  <h1 style="color: rgba(33, 125, 255, 0.864);border-bottom: 5px solid red;padding-bottom: 5px;">خدماتنا</h1>
+  <div class="row align-items-center justify-content-center">
+    <div class="col-md-8 col-sm-12">
+      <iframe class="trans" src="https://lottie.host/embed/996c568b-62bf-4d13-a14f-b72ef26d4b16/FePCMyTuCo.lottie"></iframe>
+    </div>
+    <div class="col-md-4 col-sm-12">
+      <h2 class="text-danger">تسوق عن طريق الموبايل</h2>
+      <p>يمكنك التسوق بسهولة عن طريق الموبايل في أي وقت ومن أي مكان دون أي تعقيد.</p>
+    </div>
+  </div>
+
+  <div style="justify-content: center;" class="row align-items-center">
+    <div class="col-md-4 col-sm-12">
+      <h2 style="text-wrap: nowrap;" class="text-danger trans">يمكنك شراء ما تريده وأكثر</h2>
+      <p class="trans">يمكنك شراء ما تريده وأكثر من بين آلاف المنتجات المتنوعة وبأفضل الأسعار.</p>
+    </div>
+    <div class="col-md-8 col-sm-12">
+      <iframe src="https://lottie.host/embed/d32e4b04-5ba7-4a3e-9339-97216580927e/YBz2ZZ4zHv.lottie"></iframe>
+    </div>
+  </div>
+
+  <div class="row align-items-center justify-content-center">
+    <div class="col-md-8 col-sm-12">
+      <iframe class="trans" src="https://lottie.host/embed/4c202370-90b5-49c6-9eff-db7cd56ec1f2/NlWZ6VBbxv.lottie"></iframe>
+    </div>
+    <div class="col-md-4 col-sm-12">
+      <h2 class="text-danger">سهّلنا عليك عملية الشراء</h2>
+      <p style="text-wrap: wrap;">سهّلنا عليك عملية الشراء بخطوات بسيطة وسريعة لأجل راحتك وسعادتك.</p>
+    </div>
+  </div>
+
+  <div class="row align-items-center justify-content-center">
+    <div class="col-md-4 col-sm-12">
+      <h2 class="text-danger trans">تواصل معنا</h2>
+      <p class="trans">فريقنا متوفر على مدار 24 ساعة لخدمتك والرد على جميع استفساراتك.</p>
+    </div>
+    <div class="col-md-8 col-sm-12">
+      <iframe src="https://lottie.host/embed/0ebd98c2-c790-46a4-8681-3aa6b251c15d/ai12Qy07eZ.lottie"></iframe>
+    </div>
+  </div>
+</div>
+<div class="footter"><div class="row">
+  <div class="col-md-6">
+    <h3>عن الفريق</h3>
+    <p>يقدم لك موقعنا تجربة فريدة من نوعها في عالم التسوق وقع تسوق الكاروني ممتع وسهل الاستخدام عند الحاجة إلى شراء أي نوع من المنتجات والأجهزة تؤكد لك أنك ستعار على شيء يعجبك في الكتالوج الخاص بنا عند</p>
+  </div>
+  <div class="col-md-3">
+    <h3>تواصل معنا</h3>
+    <p><i class="fa-solid fa-house"></i> مصر جامعه المنصوره</p>
+    <p><i class="fa-solid fa-envelope"></i> ali-mohamed@gmail.com</p>
+    <p><i class="fa-brands fa-whatsapp"></i> whatsapp</p>
+    <p><i class="fa-solid fa-phone"></i> phone</p>
+  </div>
+  <div class="col-md-3">
+    <h3>تابعنا</h3>
+    <a href=""><i class="fa-brands fa-facebook icon"></i></a>
+    <a href=""><i class="fa-brands fa-linkedin icon"></i></a>
+    <a href=""><i class="fa-brands fa-square-twitter icon"></i></a>
+    <a href=""><i class="fa-brands fa-discord icon"></i></a>
+  </div>
+</div>
+<p style="text-align: center;color: white;padding-bottom: 10px;">© 2026 SmartShop. جميع الحقوق محفوظة.</p>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="isotope.pkgd.min.js"></script>
+<script src="main.js"></script>
+</body>
+
+</html>
+
